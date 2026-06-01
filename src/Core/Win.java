@@ -28,7 +28,6 @@ public class Win extends javax.swing.JFrame {
         this.jButton2.setBackground(Color.yellow);
         SoundManager.playSound("/sound/win.wav", 6.0f);
         SoundManager.playSound("/sound/chupapi.wav", 3.0f);
-        SoundManager.playSound("/sound/happy.wav", 6.0f);
     }
 
     /**

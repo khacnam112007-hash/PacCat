@@ -27,7 +27,6 @@ public class Die extends javax.swing.JFrame {
         this.jButton1.setBackground(Color.yellow);
         this.jButton2.setBackground(Color.yellow);
         SoundManager.playSound("/sound/gameover.wav", 6.0f);
-        SoundManager.playSound("/sound/game-over-titanic.wav", 3.0f);
     }
 
     /**
